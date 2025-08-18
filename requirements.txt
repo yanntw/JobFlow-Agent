@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+redis
+celery
+requests
+httpx
+beautifulsoup4
+jobspy
+playwright
+playwright-stealth
+python-dotenv
+structlog
